@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hi there, I am <a href="https://christopher-h-johnson.github.io/" target="_blank">Christopher Johnson</a> 👋
+[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/christopher-hanna-johnson/)
 <!--
 **christopher-h-johnson/christopher-h-johnson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
